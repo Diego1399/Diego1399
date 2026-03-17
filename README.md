@@ -15,14 +15,12 @@
 ## 👨‍💻 Sobre mí
  
 ```yaml
-nombre:     Diego Cortez
-ubicacion:  Ciudad de Guatemala 🇬🇹
-titulo:     Ingeniero en Ciencias y Sistemas
-postgrado:  Maestría en TIC (en curso) - USAC
-rol_actual: Consultor / Project Manager @ Aseinfo
+Name:     Diego Cortez
+Location: Guatemala City 🇬🇹
+Degree:   Software Engineer
 ```
  
-Apasionado por la tecnología, el aprendizaje autodidacta y la resolución de problemas. Con experiencia en soporte de aplicaciones, automatización RPA, integración de APIs y gestión de proyectos de software.
+Passionate about technology, self-learning, and problem-solving. Experienced in application support, RPA automation, API integration, and software project management.
 
 ---
 ## 🛠️ Tech Stack
@@ -34,18 +32,18 @@ Apasionado por la tecnología, el aprendizaje autodidacta y la resolución de pr
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
  
-### Frameworks & Librerías
+### Frameworks & Libraries
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
  
-### Bases de Datos
+### Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
  
-### DevOps & Herramientas
+### DevOps & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -56,12 +54,14 @@ Apasionado por la tecnología, el aprendizaje autodidacta y la resolución de pr
  
 <div align="center">
  
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Diego1399&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF"/>
- 
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Diego1399&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&rank_icon=github"/>
+
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diego1399&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF"/>
  
 </div>
- 
+
+
+
 <div align="center">
  
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Diego1399&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF)
