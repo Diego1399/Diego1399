@@ -1,8 +1,7 @@
 <div>
  
 <!-- Header con typing animation -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Diego+Cortez+%F0%9F%91%8B;Software+Engineer;Project+Manager;Fast+Learner+%26+Self-Taught" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Diego+Cortez+%F0%9F%91%8B;Software+Engineer;Software+Engineer;Fast+Learner+%26+Self-Taught" alt="Typing SVG" />
  
 <br/>
  
@@ -10,8 +9,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegocortez99/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diego.fernando1399@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Diego1399-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diego1399)
- 
-
  
 ---
 
